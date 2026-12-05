@@ -44,7 +44,8 @@ section{padding:88px 0}
 .hero .s1{top:44px;left:6%}
 .hero .s2{bottom:48px;right:6%;transform:scaleX(-1)}
 .hero .mark{width:min(620px,88%);margin:0 auto 28px}
-.hero h1{max-width:960px;margin:22px auto 18px}
+.hero h1{max-width:960px;margin:22px auto 20px;font-size:clamp(2.6rem,7vw,5rem);line-height:1.05;letter-spacing:-.02em}
+.hero .lede.statement{font-family:var(--h);font-weight:700;color:var(--head);font-size:clamp(1.25rem,2.4vw,1.75rem);line-height:1.35;max-width:880px;text-wrap:balance}
 .hero .lede{max-width:640px;margin:0 auto 34px;font-size:1.2rem}
 .hero .fine{margin-top:18px;font-size:.95rem;color:#6a6a70}
 
@@ -56,6 +57,32 @@ section{padding:88px 0}
 .checks{list-style:none;padding:0;margin:20px 0 0}
 .checks li{position:relative;padding-left:36px;margin-bottom:12px}
 .checks li:before{content:"";position:absolute;left:0;top:4px;width:22px;height:22px;background:url(assets/plain-green-Checkmark.svg) center/contain no-repeat}
+
+
+/* purpose */
+.purpose{background:linear-gradient(#fff,#F7FAFD);text-align:center;padding:88px 0 96px}
+.purpose .sub{margin-bottom:28px}
+.purpose .big{font-size:clamp(2.6rem,7vw,5rem);line-height:1.05;margin:.1em 0 .35em;letter-spacing:-.02em}
+.purpose .statement{font-family:var(--h);font-weight:700;color:var(--head);font-size:clamp(1.35rem,2.7vw,2rem);line-height:1.35;max-width:900px;margin:0 auto 64px;text-wrap:balance}
+.statement .c-blue{color:var(--blue)}
+.statement .c-purple{color:var(--purple)}
+.statement .c-green{color:var(--green-dk)}
+.statement .fn{font-size:.5em;color:var(--text);vertical-align:super;line-height:0;margin-left:1px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;text-align:left;margin-top:44px}
+.why-card{--c:var(--blue);--tint:var(--pale-blue);position:relative;background:#fff;border-radius:24px;padding:36px 30px 32px;border:1px solid #e9edf3;box-shadow:0 24px 48px -28px rgba(11,40,80,.35),0 2px 6px rgba(11,40,80,.04);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.why-card:before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--c);z-index:2}
+.why-card:after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;background:var(--tint);z-index:0}
+.why-card>*{position:relative;z-index:1}
+.why-card:hover{transform:translateY(-4px);box-shadow:0 30px 56px -28px rgba(11,40,80,.42),0 2px 6px rgba(11,40,80,.05)}
+.why-card.purple{--c:var(--purple);--tint:var(--pale-purple)}
+.why-card.green{--c:var(--green-dk);--tint:var(--pale-green)}
+.why-card .ico{display:grid;place-items:center;width:60px;height:60px;border-radius:18px;background:var(--c);color:#fff;margin-bottom:22px;box-shadow:0 10px 20px -10px var(--c)}
+.why-card .ico svg{width:30px;height:30px}
+.why-card h3{font-size:clamp(1.35rem,2vw,1.6rem);margin-bottom:.45em;color:var(--c);white-space:nowrap}
+.why-card p{margin:0;font-size:1.05rem}
+.purpose .footnote{margin:36px auto 0;max-width:620px;font-size:.95rem;color:#6a6a70;font-style:italic;text-wrap:balance}
+.purpose .footnote sup{font-style:normal;margin-right:2px}
+@media (max-width:820px){.why{grid-template-columns:1fr}.purpose{padding:72px 0}.purpose .statement{margin-bottom:40px}}
 
 /* stack */
 .stack{position:relative;overflow:hidden;background:#F3F8FD}
@@ -258,27 +285,34 @@ h1,h2,h3{text-wrap:balance}
   <div class="wrap">
     <img class="mark" src="assets/lab-wordmark.webp" alt="Connectors Lab">
     <span class="pill" data-after="For Lab members. Summit early-adopter rate now&nbsp;open.">For Lab members. Founding rate ends December&nbsp;8 at 12pm&nbsp;ET.</span>
-    <h1>Your 2027 Summit seat,<br class="dk"> plus a year of practice.</h1>
-    <p class="lede">The Connectors Lab is a committed, year-long community of practice, and it includes your ticket to next year’s Summit.</p>
+    <h1>Nobody is self&#8209;made.</h1>
+    <p class="lede statement">Connectors Lab<sup class="fn">*</sup> is where professional gatherers stop going it alone. It’s a community that knows your work, helps you <span class="c-blue">learn faster</span> and <span class="c-purple">take bigger risks</span>, and sends you back to your groups <span class="c-green">re&#8209;energized</span>.</p>
     <a class="btn" href="https://connectors.circle.so/checkout/connectors-lab-membership" data-after-href="https://connectors.circle.so/checkout/connectors-lab-member?coupon_code=SUMMIT26">Join the Lab</a>
-    <p class="fine" data-after="&lt;b&gt;Summit early-adopter rate,&lt;/b&gt; locked in for as long as you stay."><b>Founding member rate: $997 a year,</b> locked in for as long as you stay.</p>
+    <p class="fine" data-after="&lt;b&gt;Summit early-adopter rate,&lt;/b&gt; locked in for as long as you stay. Your 2027 Summit seat is&amp;nbsp;included."><b>Founding member rate: $997 a year,</b> locked in for as long as you stay. Your 2027 Summit seat is&nbsp;included.</p>
   </div>
 </section>
 
-<section class="practice">
-  <div class="wrap grid">
-    <div>
-      <p class="sub">A practice space, not another course</p>
-      <h2>Implementation matters more than ideas.</h2>
-      <p>There’s an endless amount of information online. What’s hard to find is a room where you can try something new with real people, and get honest feedback before it counts.</p>
-      <p>That’s the Lab. Once a month, we gather for a facilitated group experience. You also get a core group of five or six people who know your work, and you come back to them all year. Between Labs, the Sandbox is open, unstructured time to bring your own question (BYOQ), or try the thing you’ve never led before.</p>
-      <ul class="checks">
-        <li>Lead an activity, an opening, or a full session with the group.</li>
-        <li>Get feedback from people who design rooms for a living.</li>
-        <li>Take it into your next workshop with confidence.</li>
-      </ul>
+<section class="purpose">
+  <div class="wrap">
+    <h2>What the Lab does for you</h2>
+    <div class="why">
+      <div class="why-card blue">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.8 10.6c.7.6 1 1.4 1 2.4h5.6c0-1 .3-1.8 1-2.4A6 6 0 0 0 12 3z"/></svg></span>
+        <h3>Learn faster</h3>
+        <p>Your delivery is your best marketing and the fastest way to grow your career. Your core group knows your work, so their feedback is specific, not&nbsp;generic.</p>
+      </div>
+      <div class="why-card purple">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+        <h3>Take bigger risks</h3>
+        <p>Lead the opening, the activity, or the full session you’ve never led before. Try it in the Sandbox first, then take it into your next workshop with&nbsp;confidence.</p>
+      </div>
+      <div class="why-card green">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4.5 13.5H11L10 22l8.5-11.5H12L13 2z"/></svg></span>
+        <h3>Leave re&#8209;energized</h3>
+        <p>As Matt Church says, your state matters more than your script. Members arrive drained and leave excited for the next one. The Lab is your monthly&nbsp;defibrillator.</p>
+      </div>
     </div>
-    <div class="photo"><img src="assets/chad-stage-wide.webp" alt="Chad Littlefield facilitating a room full of people"></div>
+    <p class="footnote"><sup>*</sup>This is not another course. It is a community space designed for active experimentation and meaningful, lasting&nbsp;connection.</p>
   </div>
 </section>
 
@@ -286,8 +320,8 @@ h1,h2,h3{text-wrap:balance}
   <div class="wash" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
   <div class="wrap">
     <header>
-      <p class="sub">What’s included</p>
-      <h2>Here’s what membership includes.</h2>
+      <p class="sub">What you get</p>
+      <h2>Here’s what Lab membership includes.</h2>
     </header>
 
     <div class="seat">
@@ -307,19 +341,19 @@ h1,h2,h3{text-wrap:balance}
     <div class="pads">
       <div class="pad blue"><div class="base"></div><div class="face">
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
-        <span class="tx"><span class="t">Monthly 2-hour Lab&nbsp;sessions</span><span class="d">A facilitated group experience, the last Wednesday of each month: 11am ET, 8am PT, 5pm Central&nbsp;Europe.</span></span>
+        <span class="tx"><span class="t">Monthly 2-hour Lab&nbsp;sessions</span><span class="d">A lab is a place to experiment, and this is where it happens. You try things hands-on, together, and learn by doing. The last Wednesday of each month at 11am ET (8am PT, 5pm Central&nbsp;Europe).</span></span>
       </div></div>
       <div class="pad green"><div class="base"></div><div class="face">
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><path d="M12 9v5M8 12l4 2 4-2"/><circle cx="4.5" cy="18" r="2"/><circle cx="19.5" cy="18" r="2"/><circle cx="12" cy="20" r="1.6"/></svg></span>
-        <span class="tx"><span class="t">Small group cohorts</span><span class="d">In January, Chad personally meets with every member in groups of five or six, matched by time zone. Your cohort keeps coming back together all year long, with its own table at every Lab and Sandbox time in&nbsp;between.</span></span>
+        <span class="tx"><span class="t">Small group cohorts</span><span class="d">Groups meet at several different times, so there’s one that fits your time zone. In January, Chad personally kicks off each group of five or six. This is where the ongoing connection happens, all year&nbsp;long.</span></span>
       </div></div>
       <div class="pad sky"><div class="base"></div><div class="face">
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg></span>
-        <span class="tx"><span class="t">Community session&nbsp;reviews</span><span class="d">Post a gathering on your calendar and get real-time feedback. We’re also putting more love into our online message board.</span></span>
+        <span class="tx"><span class="t">Community session&nbsp;reviews</span><span class="d">Post a gathering on your calendar and get real-time feedback. Our online message board is there for you 24/7.</span></span>
       </div></div>
       <div class="pad blue"><div class="base"></div><div class="face">
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></span>
-        <span class="tx"><span class="t">Recordings and Summit replays</span><span class="d">Every Lab session is recorded, plus past Summit replays, for as long as you’re a member.</span></span>
+        <span class="tx"><span class="t">Recordings and Summit replays</span><span class="d">This is a busy group, and no one expects you to make every session. Every Lab is recorded, plus past Summit replays, for as long as you’re a&nbsp;member.</span></span>
       </div></div>
       <div class="pad wide"><div class="base"></div><div class="face">
         <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="7" r="2.6"/><circle cx="18" cy="7" r="2.6"/><path d="M2 14.5c.6-2 2.1-3 4-3s3.4 1 4 3M14 14.5c.6-2 2.1-3 4-3s3.4 1 4 3"/><path d="M7 18.5c2.8 2.2 7.2 2.2 10 0"/><path d="M14.8 17.6l2.4.9-.5 2.5"/></svg></span>
@@ -340,7 +374,7 @@ h1,h2,h3{text-wrap:balance}
     <div class="card">
       <img src="assets/chad-headshot.webp" alt="Chad Littlefield">
       <div>
-        <blockquote>“My main intent when designing the Lab was to create a $10,000 experience at a tenth of the price. The Lab is where the learning, the magic, and the connection of the Summit keep going all year. Your toolkit never gets stale, you never have to go it alone, and every month there’s something already on your calendar that you know will re-energize you.”</blockquote>
+        <blockquote>“My main intent when designing the Lab was to create a $10,000 experience at a fraction of the price. The Lab is where the learning, the magic, and the connection of the Summit keep going all year. Your toolkit never gets stale, you never have to go it alone, and every month there’s something already on your calendar that you know will re-energize you.”</blockquote>
         <p class="sig">Chad Littlefield</p>
       </div>
     </div>
@@ -360,7 +394,7 @@ h1,h2,h3{text-wrap:balance}
 <section class="cmade">
   <div class="wrap narrow">
     <p class="sub">Don’t go it alone</p>
-    <h2>Nobody is self-made. The best of us are community-made.</h2>
+    <h2>The best of us are community&#8209;made.</h2>
     <p class="lede2">In <i>Community Made</i>, Jayson Gaignard makes the case that a small, committed core group changes what’s possible for you. The Lab is designed to be that&nbsp;group.</p>
     <figure>
       <svg viewBox="0 0 720 480" role="img" aria-labelledby="cgT">
@@ -441,12 +475,11 @@ h1,h2,h3{text-wrap:balance}
 <section class="faq">
   <div class="wrap narrow">
     <h2 style="text-align:center">Questions</h2>
-    <details><summary>When does the Lab meet?</summary><p>Facilitated Lab sessions are the last Wednesday of each month for two hours, starting at 11am ET (8am PT, 5pm Central Europe). In between, there are unfacilitated small group cohort and Sandbox sessions, at times that vary to work across multiple time&nbsp;zones.</p><p>The first official session is Wednesday, January 27, 2027: the AI Swap. It’s a deeply practical conversation about the philosophy, the psychology, and the very real implications of AI for connectors and&nbsp;facilitators.</p></details>
-    <details><summary>What if I can’t make it live?</summary><p>Every session is recorded and stays in the Lab for as long as you’re a member. The Sandbox works best live, so come when you can.</p></details>
+    <details><summary>When does the Lab meet?</summary><p><b>Monthly Labs:</b> the last Wednesday of every month, 11am to 1pm ET (8am PT, 5pm Central&nbsp;Europe).</p><p><b>Small groups:</b> multiple time options will be offered, so there’s one that works for your time zone. Sandbox times vary too.</p><p>The first official session is Wednesday, January 27, 2027: the AI Swap. It’s a deeply practical conversation about the philosophy, the psychology, and the very real implications of AI for connectors and&nbsp;facilitators.</p></details>
+    <details><summary>What if I can’t make it live?</summary><p>This is a busy group, and no one expects you to make every single session. Every Lab is recorded and stays in the Lab for as long as you’re a member. The Sandbox works best live, so come when you&nbsp;can.</p></details>
     <details><summary>How do the small group cohorts work?</summary><p>In January, Chad meets with every member on a short video call in groups of five or six. Groups are matched by time zone, and by who will click well, based on Circle profiles. Your cohort keeps meeting all year long and gets its own table in Remo, so you can sit with your people at every Lab. It’s opt-in, and there are plenty of chances to meet everyone else too.</p></details>
     <details><summary>Can I join later?</summary><p data-after="Yes. The Summit early-adopter rate of $1,997 a year is open now, and it stays locked in for as long as you stay. After that, the standard rate is $2,997 a year.">Yes, but not at this rate. The founding member rate ends Tuesday, December 8, at 12pm ET. At the Summit, we’ll open an early-adopter rate of $1,997 a year. After that, the standard rate is $2,997 a&nbsp;year.</p></details>
-    <details><summary>Is the Summit seat really included?</summary><p>Yes. Every year you’re a member, your Connectors Summit seat is included.</p></details>
-    <details><summary>I was a Lab member last year. Is this included?</summary><p>No. You were part of the very first Lab experiment after the 2025 Connectors Summit. To stay a member, you need to register now, or you’ll lose access to&nbsp;everything.</p></details>
+    <details><summary>Is the Summit seat really included?</summary><p>Yes. Your Connectors Summit seat (typically $997) is included every year you’re a&nbsp;member.</p></details>
   </div>
 </section>
 
